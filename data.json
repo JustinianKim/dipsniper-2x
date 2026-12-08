@@ -1,7 +1,7 @@
 {
-    "last_updated": "2026-12-08 12:49:12",
-    "session_type": "morning",
-    "session_name": "아침 장마감 확정",
+    "last_updated": "2026-12-08 16:21:31",
+    "session_type": "night",
+    "session_name": "밤 본장 실시간 시세",
     "stocks": [
         {
             "ticker": "QLD",
